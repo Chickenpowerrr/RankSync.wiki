@@ -1,7 +1,7 @@
 # Language
 
 ## Supported Languages
-This project tries to support as many Languages as possible. In order to do so it does only generate some default language files. If you feel like a language is missing, please read the `Adding a Language` part of this wiki page. 
+This project tries to support as many Languages as possible. In order to do so it does only generate some default language files. If you feel like a language is missing, please read the [Adding a Language](https://github.com/Chickenpowerrr/RankSync/wiki/Language#adding-a-language) section of this wiki page. 
 
 To see which Languages are built-in for your version of the plugin, you'll have to run the plugin one time. After that you can go to your `./plugins` directory in your Minecraft server and go to the `./plugins/RankSync/language/` directory. Right here, you'll find some .txt documents. Those contain the messages that will be used in your plugin when you decide to choose one of them. The default language is set to english (yes, I didn't write it as English since the file name is english.txt, so the name in the config should be english too and **NOT** English). 
 
