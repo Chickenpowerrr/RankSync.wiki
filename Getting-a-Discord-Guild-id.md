@@ -5,6 +5,7 @@ To use the RankSync plugin, you'll need a Guild ID. This is a number that repres
 
 ## Let's begin!
 To start off, we have to start Discord. In Discord we'll move our cursor to the server whose ID we want to get.
+
 ![Select Guild](https://i.gyazo.com/cad012a2bff41e120c9e36abad3b7f06.png)
 
 After we've moved our cursor to the correct server on the left side of your screen, we'll press the `Ctrl` button on our keyboard, while also clicking the `Left click` button of your mouse. If you pressed them simultaneously, a web version of your Discord should open in your Browser. That opens on the Discord server you selected.
