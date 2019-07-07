@@ -28,5 +28,15 @@ But we're not there yet. We haven't added the bot to your Discord server. To do 
 
 To add the bot to your Discord server, you'll have to replace the `CLIENT_ID` with this value in the following URL: `https://discordapp.com/oauth2/authorize?&client_id=CLIENT_ID&scope=bot&permissions=8`. After that you can enter the URL in your browser and go to that URL.
 
-Something like this should appear. Just select your server and click `Authorize` (in my case Autoriseer because I'm Dutch, I'm sorry) and you're good to go! Congratulations!
+Something like this should appear. Just select your server and click `Authorize` (in my case Autoriseer because I'm Dutch, I'm sorry) and than you've added the RankSync Bot to your server! Congratulations! But we've just one thing to do in order to make sure everything will work as it's supposed to do.
 ![Authorize](https://i.gyazo.com/a44368694d3d1a5d2a7b60c1b9726de5.png)
+
+Right now we need to get back to your Discord server and navigate to the "Roles" in your "Server Settings".
+![Server Settings](https://i.gyazo.com/66115ee15d46fc5ee273707ee255f6f4.png)
+![Roles](https://i.gyazo.com/e2236b3bece83c31e5b2a29791c1c38b.png)
+
+Right here you can see that the "KipBot" role is at the bottom. In order to get the bot to issue the ranks, it should be moved to the top of all the roles, you can do this by dragging it at the top.
+![Drag](https://i.gyazo.com/5d535a7ed1511d970a2781ee8892ad00.png)
+
+After that hit the "Save Changes button at the bottom. After that your bot should be installed properly!
+![Drag](https://i.gyazo.com/0ab4527d073bed70b4076d132d1661af.png)
